@@ -1,4 +1,4 @@
-<a href="https://cynthia-mo-ya.github.io/"><img src="./assets/cover.jpg" width="100%" alt="莫心雅 Cynthia Mo · 不懂项管的美术不是好策划 · 打开个人作品集"></a>
+<a href="https://cynthia-mo-ya.github.io/"><img src="./assets/archive.jpg" width="100%" alt="莫心雅 Cynthia Mo · 懂项管的美术才是好策划 · 打开个人作品集"></a>
 
 你好，我是 **莫心雅（Cynthia Mo）**，学数字媒体艺术，做游戏策划。
 
