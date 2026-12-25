@@ -1,6 +1,6 @@
 <p align="center">
   <strong>Game Designer &nbsp; × &nbsp; Full-Stack Developer</strong><br>
-  <sub>Game&nbsp;Design &nbsp;·&nbsp; Game&nbsp;Art &nbsp;·&nbsp; Project&nbsp;Management</sub>
+  <code>Game&nbsp;Design</code> <code>Game&nbsp;Art</code> <code>Project&nbsp;Management</code>
 </p>
 
 <p align="center">
