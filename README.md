@@ -18,17 +18,17 @@
 
 <p align="center">
   <strong>Tech Stack</strong><br>
-  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/unrealengine.svg"><img src="./assets/stack/unrealengine.svg" height="20" alt="Unreal Engine"></picture></a>
-  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/godotengine.svg"><img src="./assets/stack/godotengine.svg" height="20" alt="Godot"></picture></a>
-  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/figma.svg"><img src="./assets/stack/figma.svg" height="20" alt="Figma"></picture></a>
-  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/notion.svg"><img src="./assets/stack/notion.svg" height="20" alt="Notion"></picture></a>
-  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/git.svg"><img src="./assets/stack/git.svg" height="20" alt="Git"></picture></a>
-  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/python.svg"><img src="./assets/stack/python.svg" height="20" alt="Python"></picture></a>
-  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/javascript.svg"><img src="./assets/stack/javascript.svg" height="20" alt="JavaScript"></picture></a>
-  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/react.svg"><img src="./assets/stack/react.svg" height="20" alt="React"></picture></a>
-  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/nextdotjs.svg"><img src="./assets/stack/nextdotjs.svg" height="20" alt="Next.js"></picture></a>
-  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/nodedotjs.svg"><img src="./assets/stack/nodedotjs.svg" height="20" alt="Node.js"></picture></a>
-  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/vercel.svg"><img src="./assets/stack/vercel.svg" height="20" alt="Vercel"></picture></a>
+  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/unrealengine.svg"><img src="./assets/stack/light/unrealengine.svg" height="20" alt="Unreal Engine"></picture></a>
+  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/godotengine.svg"><img src="./assets/stack/light/godotengine.svg" height="20" alt="Godot"></picture></a>
+  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/figma.svg"><img src="./assets/stack/light/figma.svg" height="20" alt="Figma"></picture></a>
+  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/notion.svg"><img src="./assets/stack/light/notion.svg" height="20" alt="Notion"></picture></a>
+  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/git.svg"><img src="./assets/stack/light/git.svg" height="20" alt="Git"></picture></a>
+  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/python.svg"><img src="./assets/stack/light/python.svg" height="20" alt="Python"></picture></a>
+  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/javascript.svg"><img src="./assets/stack/light/javascript.svg" height="20" alt="JavaScript"></picture></a>
+  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/react.svg"><img src="./assets/stack/light/react.svg" height="20" alt="React"></picture></a>
+  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/nextdotjs.svg"><img src="./assets/stack/light/nextdotjs.svg" height="20" alt="Next.js"></picture></a>
+  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/nodedotjs.svg"><img src="./assets/stack/light/nodedotjs.svg" height="20" alt="Node.js"></picture></a>
+  <a href="https://cynthia-mo-ya.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/dark/vercel.svg"><img src="./assets/stack/light/vercel.svg" height="20" alt="Vercel"></picture></a>
 </p>
 
 <p align="center">
