@@ -10,20 +10,20 @@
   <a href="https://cynthia-mo-ya.github.io/#jinling"><img src="./assets/jinling.jpg" width="32%" alt="金陵残梦 · 双人叙事解谜策划案"></a>
 </p>
 
-**[一腚要发柴](https://cynthia-mo-ya.github.io/#forest)**　四人团队 · [资料](https://github.com/Cynthia-Mo-Ya/forest-party-design) · [源码](https://github.com/Cynthia-Mo-Ya/gamejam-forest)<br>我负责整体玩法和地图，设计了三条运木路线。玩家双手扛着木头，没法腾出手打熊，于是我设计了四招屁股攻击，能反击追兵，也能把队友顶飞。
+**[一腚要发柴](https://cynthia-mo-ya.github.io/#forest)**　四人团队 · [资料](https://github.com/Cynthia-Mo-Ya/forest-party-design) · [源码](https://github.com/Cynthia-Mo-Ya/gamejam-forest)<br>我负责整体玩法和地图，设计了三条运木路线。豆豆扛木时腾不出手，我给它设计了四招屁股攻击，既能打熊，也能把队友顶飞。
 
-**[长夜守望者](https://cynthia-mo-ya.github.io/#longwatch)**　三人团队 · [资料](https://github.com/Cynthia-Mo-Ya/the-long-watch) · [源码](https://github.com/eiddiedev/gamejam_mj)<br>白天绕路探索，入夜前得赶回营地。我把八座堡垒间的支路连成四个回环，用 35 盏灯标出主路，还为 14 类巨人遗物设计了动作、操作和镜头反馈。
+**[长夜守望者](https://cynthia-mo-ya.github.io/#longwatch)**　三人团队 · [资料](https://github.com/Cynthia-Mo-Ya/the-long-watch) · [源码](https://github.com/eiddiedev/gamejam_mj)<br>我把八座堡垒间的支路连成四个回环，用 35 盏灯指引玩家在入夜前回营。我还为 14 类巨人遗物设计了操作、动作与镜头反馈。
 
 **[金陵残梦](https://cynthia-mo-ya.github.io/#jinling)**　个人策划案 · [文档](https://github.com/Cynthia-Mo-Ya/jinling-design) · [网站](https://cynthia-mo-ya.github.io/jinling-canmeng/)<br>我把《红楼梦》写成双人解谜关卡，让两位玩家分别看见机关和记忆。黛玉章里，一人用绢袋收花，另一人用画笔把花瓣织成桥。
 
-**更多设计**　[闹鬼农场](https://github.com/Cynthia-Mo-Ya/haunted-farm)　[玛卡薇](https://github.com/Cynthia-Mo-Ya/makavi)　[狸的旅行日记](https://github.com/Cynthia-Mo-Ya/lico-travel-diary)　[风险看板](https://cynthia-mo-ya.github.io/lol-risk-dashboard/)
+[闹鬼农场](https://github.com/Cynthia-Mo-Ya/haunted-farm)　[玛卡薇](https://github.com/Cynthia-Mo-Ya/makavi)　[狸的旅行日记](https://github.com/Cynthia-Mo-Ya/lico-travel-diary)　[风险看板](https://cynthia-mo-ya.github.io/lol-risk-dashboard/)
 
 <details>
 <summary>English · Game design and selected work</summary>
 
 I'm **Cynthia Mo**, a game designer working on gameplay systems, levels, and narrative. During my level design internship at Tencent's LIGHTSPEED STUDIOS, I mapped streets and buildings in Figma and built Unreal Engine blockouts with AI assistance. I recorded gameplay from reference titles and analyzed the relationship between controls, character movement, and camera response.
 
-- **[A Buttload of Firewood](https://github.com/Cynthia-Mo-Ya/forest-party-design)** · On a team of four, I designed three delivery routes and four butt attacks that let players fend off bears without dropping their logs. The same moves can send a teammate flying. [Team source code](https://github.com/Cynthia-Mo-Ya/gamejam-forest)
+- **[A Buttload of Firewood](https://github.com/Cynthia-Mo-Ya/forest-party-design)** · On a team of four, I designed the core gameplay, including three delivery routes and four butt attacks that let players fend off bears without dropping their logs. The same moves can send a teammate flying. [Team source code](https://github.com/Cynthia-Mo-Ya/gamejam-forest)
 - **[The Long Watch](https://github.com/Cynthia-Mo-Ya/the-long-watch)** · I linked eight forts with four looping routes, marked the main road with 35 lamps, and designed interactions for 14 types of giant relics. [Team source code](https://github.com/eiddiedev/gamejam_mj)
 - **[Remnant Dream of Jinling](https://github.com/Cynthia-Mo-Ya/jinling-design)** · My solo design proposal turns six stories from *Dream of the Red Chamber* into co-op puzzles. One player gathers fallen petals, and the other paints them into a bridge. [Interactive project site](https://cynthia-mo-ya.github.io/jinling-canmeng/)
 
