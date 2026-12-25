@@ -1,5 +1,5 @@
 <p align="center">
-  <strong>Game Designer</strong> &nbsp; <sub>+ Full-Stack Developer</sub><br>
+  <strong>Game Designer</strong> &nbsp; + &nbsp; Full-Stack Developer<br>
   <code>Gameplay</code> <code>Systems</code> <code>Narrative</code>
 </p>
 
