@@ -1,6 +1,10 @@
 <p align="center">
-  <strong>Game Designer &nbsp; × &nbsp; Full-Stack Developer</strong><br>
-  <code>Game&nbsp;Design</code> <code>Game&nbsp;Art</code> <code>Project&nbsp;Management</code>
+  <strong>Game Designer</strong> &nbsp; <sub>+ Full-Stack Developer</sub><br>
+  <code>Gameplay</code> <code>Systems</code> <code>Narrative</code>
+</p>
+
+<p align="center">
+  I’m Cynthia. I like giving players a shortcut and&nbsp;a&nbsp;good&nbsp;reason to take&nbsp;the&nbsp;long&nbsp;way.
 </p>
 
 <p align="center">
