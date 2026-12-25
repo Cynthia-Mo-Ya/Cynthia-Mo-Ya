@@ -1,13 +1,6 @@
-<p align="center"><strong>Game Designer &nbsp; × &nbsp; Full-Stack Developer</strong></p>
-
 <p align="center">
-  <a href="https://cynthia-mo-ya.github.io/#forest" title="Gameplay Design">Gameplay</a>&nbsp;·
-  <a href="https://cynthia-mo-ya.github.io/#jinling" title="Systems Design">Systems</a>&nbsp;·
-  <a href="https://cynthia-mo-ya.github.io/#farm" title="Level Design">Levels</a>&nbsp;·
-  <a href="https://cynthia-mo-ya.github.io/#longwatch" title="Narrative Design">Narrative</a>&nbsp;·
-  <a href="https://cynthia-mo-ya.github.io/#moba">Combat&nbsp;&amp;&nbsp;Balance</a>&nbsp;·
-  <a href="https://cynthia-mo-ya.github.io/#gameart">Game&nbsp;Art</a>&nbsp;·
-  <a href="https://cynthia-mo-ya.github.io/#aipm">Project&nbsp;Management</a>
+  <strong>Game Designer &nbsp; × &nbsp; Full-Stack Developer</strong><br>
+  <sub>Game&nbsp;Design &nbsp;·&nbsp; Game&nbsp;Art &nbsp;·&nbsp; Project&nbsp;Management</sub>
 </p>
 
 <p align="center">

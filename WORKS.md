@@ -12,17 +12,17 @@
   <a href="https://cynthia-mo-ya.github.io/#jinling"><img src="./assets/jinling.jpg" width="32%" alt="金陵残梦 · 双人叙事解谜策划案"></a>
 </p>
 
-**[一腚要发柴](https://github.com/Cynthia-Mo-Ya/gamejam-forest)**　[设计资料](https://github.com/Cynthia-Mo-Ya/gamejam-forest/tree/main/portfolio) · [实机演示](https://cynthia-mo-ya.github.io/#forest)<br>扛木反击、三条运木路线和多人交互
+**[一腚要发柴](https://github.com/Cynthia-Mo-Ya/gamejam-forest)**　[设计资料](https://github.com/Cynthia-Mo-Ya/gamejam-forest/tree/main/portfolio) · [实机演示](https://cynthia-mo-ya.github.io/#forest)<br>玩法设计 · 扛木反击、三条运木路线和多人交互
 
-**[长夜守望者](https://github.com/eiddiedev/gamejam_mj)**　[设计资料](https://github.com/Cynthia-Mo-Ya/Cynthia-Mo-Ya/tree/main/works/long-watch) · [游戏下载](https://github.com/Cynthia-Mo-Ya/Cynthia-Mo-Ya/releases/tag/long-watch-files)<br>河谷关卡、遗物交互与世界观
+**[长夜守望者](https://github.com/eiddiedev/gamejam_mj)**　[设计资料](https://github.com/Cynthia-Mo-Ya/Cynthia-Mo-Ya/tree/main/works/long-watch) · [游戏下载](https://github.com/Cynthia-Mo-Ya/Cynthia-Mo-Ya/releases/tag/long-watch-files)<br>叙事设计 · 河谷三百年历史、遗物交互与探索路线
 
-**[金陵残梦](https://github.com/Cynthia-Mo-Ya/jinling-design)**　[交互网站](https://cynthia-mo-ya.github.io/jinling-canmeng/)<br>双人叙事解谜策划案、梦觉 APP 设计与互动装置
+**[金陵残梦](https://github.com/Cynthia-Mo-Ya/jinling-design)**　[交互网站](https://cynthia-mo-ya.github.io/jinling-canmeng/)<br>系统设计 · 双人解谜、关系系统与四种结局，另附梦觉 APP 设计和互动装置
 
 **[狸的旅行日记](https://github.com/Cynthia-Mo-Ya/lico-travel-diary)**　[演示视频](https://cynthia-mo-ya.github.io/#lico)<br>宠物旅行玩法、AI 美术构图与书画互动
 
-**[闹鬼农场](https://github.com/Cynthia-Mo-Ya/haunted-farm)**　[关卡演示](https://cynthia-mo-ya.github.io/#farm)<br>UE 关卡白盒、灯光引导与收集战斗
+**[闹鬼农场](https://github.com/Cynthia-Mo-Ya/haunted-farm)**　[关卡演示](https://cynthia-mo-ya.github.io/#farm)<br>关卡设计 · UE 白盒、灯光引导与收集战斗
 
-**[玛卡薇 · 缚命船医](https://github.com/Cynthia-Mo-Ya/makavi)**　[英雄设计](https://cynthia-mo-ya.github.io/#moba)<br>原创辅助英雄、技能反制与数值模拟
+**[玛卡薇 · 缚命船医](https://github.com/Cynthia-Mo-Ya/makavi)**　[英雄设计](https://cynthia-mo-ya.github.io/#moba)<br>战斗与平衡 · 原创辅助英雄、技能反制与数值模拟
 
 ## 项目管理与赛事
 
