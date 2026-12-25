@@ -28,4 +28,4 @@
 
 **[你就是系统](https://github.com/Cynthia-Mo-Ya/you-are-the-system)**<br>用动作和画笔模拟交互系统
 
-**[记忆当铺](https://github.com/Cynthia-Mo-Ya/memory-pawnshop)**<br>《临界场》观展分析、感官体验设计与现场统筹
+**[记忆当铺](https://github.com/Cynthia-Mo-Ya/memory-pawnshop)**　[前期调研 · 《临界场》](https://raw.githubusercontent.com/Cynthia-Mo-Ya/memory-pawnshop/main/%E4%B8%B4%E7%95%8C%E5%9C%BA_%E7%9C%8B%E5%B1%95%E8%AE%B0%E5%BD%95%E4%B8%8E%E5%88%86%E6%9E%90.png)<br>感官体验流程、引导台本与现场统筹
