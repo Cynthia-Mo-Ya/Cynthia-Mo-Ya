@@ -4,9 +4,9 @@
 
 ## 游戏策划与关卡设计
 
-**[一腚要发柴](https://github.com/Cynthia-Mo-Ya/gamejam-forest)**　[设计资料](https://github.com/Cynthia-Mo-Ya/forest-party-design) · [实机演示](https://cynthia-mo-ya.github.io/#forest)<br>扛木反击、三条运木路线和多人交互
+**[一腚要发柴](https://github.com/Cynthia-Mo-Ya/gamejam-forest)**　[设计资料](https://github.com/Cynthia-Mo-Ya/gamejam-forest/tree/main/portfolio) · [实机演示](https://cynthia-mo-ya.github.io/#forest)<br>扛木反击、三条运木路线和多人交互
 
-**[长夜守望者](https://github.com/eiddiedev/gamejam_mj)**　[设计资料](https://github.com/Cynthia-Mo-Ya/the-long-watch) · [游戏下载](https://github.com/Cynthia-Mo-Ya/the-long-watch/releases/tag/works)<br>河谷关卡、遗物交互与世界观
+**[长夜守望者](https://github.com/eiddiedev/gamejam_mj)**　[设计资料](https://github.com/Cynthia-Mo-Ya/Cynthia-Mo-Ya/tree/main/works/long-watch) · [游戏下载](https://github.com/Cynthia-Mo-Ya/Cynthia-Mo-Ya/releases/tag/long-watch-files)<br>河谷关卡、遗物交互与世界观
 
 **[金陵残梦](https://github.com/Cynthia-Mo-Ya/jinling-design)**　[交互网站](https://cynthia-mo-ya.github.io/jinling-canmeng/)<br>双人叙事解谜策划案、梦觉 APP 设计与互动装置
 
