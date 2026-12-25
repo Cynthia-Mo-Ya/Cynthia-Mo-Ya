@@ -1,8 +1,16 @@
+<a href="https://cynthia-mo-ya.github.io/"><img src="./assets/archive.jpg" width="100%" alt="莫心雅 Cynthia Mo · 懂项管的美术才是好策划 · 打开个人作品集"></a>
+
 # 莫心雅的作品仓库
 
 [个人主页](https://github.com/Cynthia-Mo-Ya) · [在线作品集](https://cynthia-mo-ya.github.io/)
 
 ## 游戏策划与关卡设计
+
+<p align="center">
+  <a href="https://cynthia-mo-ya.github.io/#forest"><img src="./assets/forest.jpg" width="32%" alt="一腚要发柴 · 多人伐木派对"></a>
+  <a href="https://cynthia-mo-ya.github.io/#longwatch"><img src="./assets/longwatch.jpg" width="32%" alt="长夜守望者 · 河谷探索与夜间生存"></a>
+  <a href="https://cynthia-mo-ya.github.io/#jinling"><img src="./assets/jinling.jpg" width="32%" alt="金陵残梦 · 双人叙事解谜策划案"></a>
+</p>
 
 **[一腚要发柴](https://github.com/Cynthia-Mo-Ya/gamejam-forest)**　[设计资料](https://github.com/Cynthia-Mo-Ya/gamejam-forest/tree/main/portfolio) · [实机演示](https://cynthia-mo-ya.github.io/#forest)<br>扛木反击、三条运木路线和多人交互
 
