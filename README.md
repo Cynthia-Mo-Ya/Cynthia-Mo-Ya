@@ -12,8 +12,6 @@
   <a href="https://cynthia-mo-ya.github.io/#jinling"><img src="./assets/jinling.jpg" width="32%" alt="金陵残梦 · 双人叙事解谜策划案"></a>
 </p>
 
-<p align="center">I build web apps. I also gave a little bean four ways to fight a bear.</p>
-
 <p align="center">
   <a href="https://cynthia-mo-ya.github.io/">Portfolio</a> &nbsp; / &nbsp; <a href="https://github.com/Cynthia-Mo-Ya/Cynthia-Mo-Ya/blob/main/WORKS.md">All projects</a> &nbsp; / &nbsp; <a href="https://cynthia-mo-ya.github.io/#contact">Contact</a>
 </p>
